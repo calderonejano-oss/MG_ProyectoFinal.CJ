@@ -31,6 +31,7 @@ public class Movimiento : MonoBehaviour
     void Awake()
     {
         rb = GetComponent<Rigidbody>();
+        Cursor.lockState = CursorLockMode.None;
     }
     void Start()
     {
