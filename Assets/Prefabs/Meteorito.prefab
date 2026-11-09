@@ -12,9 +12,9 @@ GameObject:
   - component: {fileID: 6816088678586370412}
   - component: {fileID: 8967457336229336291}
   - component: {fileID: 7708538208792897074}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Meteorito
-  m_TagString: Untagged
+  m_TagString: Rock
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0

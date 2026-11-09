@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 1417070209376182624}
   - component: {fileID: 3229109606038303580}
   - component: {fileID: 4634879267232166824}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: Planeta
   m_TagString: Untagged
   m_Icon: {fileID: 0}

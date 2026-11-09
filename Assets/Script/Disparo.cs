@@ -7,12 +7,13 @@ public class Disparo : MonoBehaviour
     [SerializeField] private GameObject[] prefabs;
     [SerializeField] private float bulletForce;
     public Rigidbody rb;
+    
+    
     void Start()
     {
         rb = GetComponent<Rigidbody>();
+    
     }
-
-   
     void Update()
     {
         if (Input.GetMouseButtonDown(0))
@@ -22,5 +23,7 @@ public class Disparo : MonoBehaviour
             GameObject balaRight = Instantiate(prefabs[1], SpawnBalas[1].position, SpawnBalas[1].rotation);
             balaRight.GetComponent<Rigidbody>().AddForce(SpawnBalas[1].forward * bulletForce, ForceMode.Impulse);
         }
+        
     }
+   
 }

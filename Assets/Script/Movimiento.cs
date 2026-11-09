@@ -1,10 +1,12 @@
 using System;
+using System.Collections;
 using Unity.VisualScripting;
 using UnityEngine;
 
 public class Movimiento : MonoBehaviour
 {
     public Rigidbody rb;
+    public Transform visualModel;
 
     [Header("Velocidad")]
     [SerializeField] private float Speed;
@@ -12,6 +14,7 @@ public class Movimiento : MonoBehaviour
     [SerializeField] private float SpeedRoll;
     [SerializeField] private float SpeedUpUnder;
     [SerializeField] private float SpeedCamare;
+    [SerializeField] private float SpeedAceleration;
 
     // Input
     float horizontal;
@@ -21,12 +24,15 @@ public class Movimiento : MonoBehaviour
     float mouseInputX;
     float mouseInputY;
 
-    [Header("Sprint")]
-    [SerializeField] private float ForceSprint;
-    [SerializeField] private float SpeedMultiplicar;
+    [Header("Dash")]
+    [SerializeField] private float ForceDash;
+    [SerializeField] private float ForcedashS;
+
     [Header("Dash Lateral y Giro")]
-    [SerializeField] private float sideDashForce = 20f;     // Fuerza del impulso lateral
+    [SerializeField] private float sideDashForce;    
     
+    [SerializeField] private float DurationDashAceleration;
+
     [SerializeField,TextArea] private string Descripcion;
 
     void Awake()
@@ -52,45 +58,58 @@ public class Movimiento : MonoBehaviour
 
         rb.AddTorque(rb.transform.right * SpeedCamare * mouseInputY * -1 *Time.deltaTime, ForceMode. VelocityChange); 
         rb.AddTorque(rb.transform.up * SpeedCamare * mouseInputX * Time.deltaTime, ForceMode. VelocityChange);
+        if (Input.GetKeyDown(KeyCode.LeftShift)&& Input.GetKey(KeyCode.W)){StartCoroutine(sprintW());}
+        if (Input.GetKeyDown(KeyCode.LeftShift)&& Input.GetKey(KeyCode.A)){DashA();}
+        if (Input.GetKeyDown(KeyCode.LeftShift)&& Input.GetKey(KeyCode.D)){DashD();}
+        if (Input.GetKeyDown(KeyCode.LeftShift)&& Input.GetKey(KeyCode.S)){sprintS();}
     }
 
     void FixedUpdate()
     {
-        rb.AddForce(rb.transform.TransformDirection(Vector3.forward) * vertical * Speed * Time.deltaTime, ForceMode.VelocityChange);
-        rb.AddForce(rb.transform.TransformDirection(Vector3.right) * horizontal * Speed * Time.deltaTime, ForceMode.VelocityChange);
-        rb.AddForce(rb.transform.TransformDirection(Vector3.down) * UpYUnderInput * SpeedUpUnder * Time.deltaTime, ForceMode.VelocityChange);
+        rb.AddForce(rb.transform.TransformDirection(Vector3.forward) * vertical * Speed*Time.deltaTime, ForceMode.VelocityChange);
+        rb.AddForce(rb.transform.TransformDirection(Vector3.right) * horizontal * Speed*Time.deltaTime, ForceMode.VelocityChange);
+        rb.AddForce(rb.transform.TransformDirection(Vector3.down) * UpYUnderInput * SpeedUpUnder*Time.deltaTime, ForceMode.VelocityChange);
         rb.AddTorque(rb.transform.forward * SpeedRoll * RollInput * Time.deltaTime, ForceMode.VelocityChange);
     }
-    void sprintW()
+    IEnumerator sprintW()
     {
-        if (Input.GetKey(KeyCode.LeftShift)&& Input.GetKey(KeyCode.W))
-        {
-            rb.AddForce(rb.transform.TransformDirection(Vector3.forward)*vertical*Speed*SpeedMultiplicar*Time.deltaTime,ForceMode.Impulse);
-            Debug.Log("sprinthecho");
-        }
-    }
-    void SprintRoll()
-    {
-        if (Input.GetKeyDown(KeyCode.LeftShift)&&Input.GetKeyDown(KeyCode.A))
-        {
-            // Impulso físico seco hacia la izquierda local (-transform.right)
-            rb.AddForce(-rb.transform.TransformDirection(Vector3.right) * sideDashForce, ForceMode.Impulse);
-            
-            // Sumamos un golpe de giro al roll local para que la nave se incline al esquivar
-            RollInput += 35f; 
-            Debug.Log("izquierda");
-            
-        }
+        rb.AddForce(gameObject.transform.forward*Speed*sideDashForce,ForceMode.VelocityChange);
+        Debug.Log("sprinthecho");
+        Speed += SpeedAceleration;
+        yield return new WaitForSeconds(DurationDashAceleration);
+        Speed -= SpeedAceleration;
 
-        if (Input.GetKeyDown(KeyCode.LeftShift)&&Input.GetKeyDown(KeyCode.D))
-        {
-            // Impulso físico seco hacia la derecha local (transform.right)
-            rb.AddForce(rb.transform.TransformDirection(Vector3.right) * sideDashForce, ForceMode.Impulse);
-            
-            // Sumamos un golpe de giro contrario al roll local
-            RollInput -= 35f; 
-               Debug.Log("derecha");
+    }
+    void sprintS()
+    {
+        rb.AddForce(-gameObject.transform.forward*Speed*sideDashForce,ForceMode.VelocityChange);
+        Debug.Log("sprinthecho");
+    }
+    void DashA()
+    {
+        rb.AddForce(-gameObject.transform.right*Speed*sideDashForce,ForceMode.VelocityChange);
+        Debug.Log("DashA");
+        StartCoroutine(GirarRoll(-360f, 0.5f)); 
         
+    }
+    void DashD()
+    {
+        rb.AddForce(gameObject.transform.right*Speed*ForcedashS,ForceMode.VelocityChange);
+        Debug.Log("DashD");
+        StartCoroutine(GirarRoll(360f, 0.5f)); 
+    }
+   System.Collections.IEnumerator GirarRoll(float anguloTotal, float duracion)
+    {
+        float tiempoElapsed = 0f;
+        Quaternion rotacionInicial = visualModel.localRotation;
+
+        while (tiempoElapsed < duracion)
+        {
+            float anguloActual = Mathf.Lerp(0f, anguloTotal, tiempoElapsed / duracion);
+            visualModel.localRotation = rotacionInicial * Quaternion.Euler(0f, anguloActual, 0f);
+            tiempoElapsed += Time.deltaTime;
+            yield return null;
         }
+        visualModel.localRotation = rotacionInicial;
     }
 }
