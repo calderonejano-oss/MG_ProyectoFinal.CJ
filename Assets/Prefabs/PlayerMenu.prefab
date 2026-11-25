@@ -203,7 +203,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a85cadd7dca4abf833b8372c5e0ba1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovimientoMenu
-  speedMov: 9.5
+  speedMov: 10
   rg: {fileID: 0}
   tr: {fileID: 2121111805925789464}
   InputSalto: 32
