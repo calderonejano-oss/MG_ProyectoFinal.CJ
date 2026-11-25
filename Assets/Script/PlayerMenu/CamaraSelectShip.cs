@@ -4,6 +4,7 @@ public class CamaraSelectShip : MonoBehaviour
 {
     public GameObject camaraSelectShip;
     public bool camaraActivada;
+    public CamaraFirtPerson camaraFirtPerson;
     void Start()
     {
         
@@ -20,6 +21,8 @@ public class CamaraSelectShip : MonoBehaviour
         {
             camaraSelectShip.SetActive(true);
             camaraActivada = true;
+            Cursor.lockState = CursorLockMode.None;
+            Cursor.visible = true;
         }
     }
     void OnTriggerExit(Collider other)
@@ -28,6 +31,9 @@ public class CamaraSelectShip : MonoBehaviour
         {
             camaraSelectShip.SetActive(false);
             camaraActivada = false;
+            Cursor.lockState = CursorLockMode.Locked;
+            Cursor.visible = false;
+            
         }
     }
 }
