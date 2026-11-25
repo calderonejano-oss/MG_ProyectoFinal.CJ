@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 8923734392446132807}
   - component: {fileID: 1714525957340534118}
   - component: {fileID: 8477538828727804495}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: groundMenu
   m_TagString: Untagged
   m_Icon: {fileID: 0}

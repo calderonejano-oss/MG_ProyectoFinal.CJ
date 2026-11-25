@@ -923,8 +923,8 @@ Rigidbody:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1770746150}
   serializedVersion: 5
-  m_Mass: 50
-  m_LinearDamping: 10
+  m_Mass: 1
+  m_LinearDamping: 0.65
   m_AngularDamping: 0.05
   m_CenterOfMass: {x: 0, y: 0, z: 0}
   m_InertiaTensor: {x: 1, y: 1, z: 1}
@@ -954,9 +954,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 08a85cadd7dca4abf833b8372c5e0ba1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovimientoMenu
-  speedMov: 8
+  speedMov: 9
   rg: {fileID: 0}
   tr: {fileID: 1770746154}
+  InputSalto: 32
+  ForceJump: 8
+  DistanciaRaycats: 1.2
+  GroundJump:
+    serializedVersion: 2
+    m_Bits: 64
+  Jump: 0
+  InputCrouch: 306
+  crouch: 0
+  smhootCrouch: 3
+  crouchScaleY: 0.5
 --- !u!1001 &3690119169351602129
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -995,7 +1006,7 @@ PrefabInstance:
       objectReference: {fileID: 524682505}
     - target: {fileID: 6311585301293083440, guid: e8beb24bcf8e341e79a56f0b35a22512, type: 3}
       propertyPath: m_VersionIndex
-      value: 3510
+      value: 3513
       objectReference: {fileID: 0}
     - target: {fileID: 6665423131770059267, guid: e8beb24bcf8e341e79a56f0b35a22512, type: 3}
       propertyPath: m_LocalPosition.x

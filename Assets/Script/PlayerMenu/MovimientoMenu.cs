@@ -1,36 +1,73 @@
+using System.Data;
 using UnityEngine;
 
 public class MovimientoMenu : MonoBehaviour
 {
+    [Header("Movimiento")]
     [SerializeField] private float speedMov;
     public Rigidbody rg;
     public Transform tr;
     float HorizontalX;
     float VerticalY;
     Vector3 MoveForce;
-    
+
+    [Header("Jump & Raycast")]
+    [SerializeField]private KeyCode InputSalto = KeyCode.Space; 
+    [SerializeField]private float ForceJump;
+    [SerializeField]private float DistanciaRaycats;
+    public LayerMask GroundJump;
+    [SerializeField]private bool Jump;
+
+    [SerializeField]private KeyCode InputCrouch = KeyCode.LeftControl;
+    [SerializeField]private bool crouch;
+    [SerializeField]private float smhootCrouch;
+    [SerializeField]private float crouchScaleY;
+    private  Vector3 scaleOrigini;
+    private Vector3 scaleCrouch;  
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         rg = GetComponent<Rigidbody>();
         rg.freezeRotation = true;
+        scaleOrigini = transform.localScale;
+        scaleCrouch = new Vector3(scaleOrigini.x, crouchScaleY, scaleOrigini.z);
     }
     public void MyInput()
     {
+        // mvimiento
         HorizontalX = Input.GetAxisRaw("Horizontal");
         VerticalY = Input.GetAxisRaw("Vertical");
+
+        // salto
+        if (Jump && Input.GetKeyDown(InputSalto))
+        {
+            rg.AddForce(Vector3.up * ForceJump, ForceMode.Impulse);
+        }  
+
+        // agacharse
+        crouch = Input.GetKey(InputCrouch);
     }
     void FixedUpdate()
     {
-        MoveFirtPlayer();
+        MoveYCrouch();
     }
     void Update()
     {
         MyInput();
+
+        // Raycast
+        Jump = Physics.Raycast(transform.position, Vector3.down, DistanciaRaycats, GroundJump);
+        Color colorRayo = Jump ? Color.green : Color.red;
+        Debug.DrawRay(transform.position, Vector3.down * DistanciaRaycats, colorRayo);
     }
-    public void MoveFirtPlayer()
+    public void MoveYCrouch()
     {
+        // movimiento
         MoveForce = tr.forward * VerticalY + tr.right * HorizontalX;
         rg.AddForce(MoveForce.normalized*speedMov*Time.deltaTime,ForceMode.VelocityChange);
+
+        // agacharse
+        Vector3 escala = crouch ? scaleCrouch : scaleOrigini; 
+        transform.localScale = Vector3.Lerp(transform.localScale, escala, Time.deltaTime * smhootCrouch);
     }
 }
