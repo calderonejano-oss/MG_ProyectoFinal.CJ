@@ -22,12 +22,13 @@ public class MovimientoMenu : MonoBehaviour
     [SerializeField]private bool crouch;
     [SerializeField]private float smhootCrouch;
     [SerializeField]private float crouchScaleY;
+    [SerializeField]private float SpeedCrouch;
     private  Vector3 scaleOrigini;
     private Vector3 scaleCrouch;  
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        rg = GetComponent<Rigidbody>();
+        rg = GetComponentInChildren<Rigidbody>();
         rg.freezeRotation = true;
         scaleOrigini = transform.localScale;
         scaleCrouch = new Vector3(scaleOrigini.x, crouchScaleY, scaleOrigini.z);
@@ -62,12 +63,14 @@ public class MovimientoMenu : MonoBehaviour
     }
     public void MoveYCrouch()
     {
+        
         // movimiento
         MoveForce = tr.forward * VerticalY + tr.right * HorizontalX;
-        rg.AddForce(MoveForce.normalized*speedMov*Time.deltaTime,ForceMode.VelocityChange);
+        float speed = crouch ? SpeedCrouch : speedMov;
+        rg.AddForce(MoveForce.normalized * speed * Time.fixedDeltaTime,ForceMode.VelocityChange);
 
         // agacharse
         Vector3 escala = crouch ? scaleCrouch : scaleOrigini; 
-        transform.localScale = Vector3.Lerp(transform.localScale, escala, Time.deltaTime * smhootCrouch);
+        transform.localScale = Vector3.Lerp(transform.localScale, escala, Time.fixedDeltaTime * smhootCrouch);    
     }
 }
