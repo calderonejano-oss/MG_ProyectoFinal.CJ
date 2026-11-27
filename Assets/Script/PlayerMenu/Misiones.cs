@@ -15,7 +15,7 @@ public class Misiones : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        MostrarMision();
+        
     }
 
     // Update is called once per frame
