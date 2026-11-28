@@ -1,19 +1,37 @@
+using System.Collections;
+using Unity.VectorGraphics;
 using UnityEngine;
+using UnityEngine.UI;
+using UnityEngine.SceneManagement;
 
 public class Select : MonoBehaviour
 {
     public GameObject[] prefabNaves;
     public Transform puntoDeExhibicion;
-    public int indice;
+    [SerializeField]private int indice;
     [SerializeField]private GameObject contenedorEnEscena;
-    public float velocidadGiro;
+    [SerializeField]private float velocidadGiro;
     public GameObject Bloqueado;
     public GameObject Juagar;
     public bool EstaBloqueado;
 
+
+    public GameObject canvasTransicion;
+    public Image ImagenCambiarEscena;
+    [SerializeField]private float SpeedImagenTransicion;
+    [Range(0f, 3f)]
+    [SerializeField]private float tiempo;
+    void Awake()
+    {
+        canvasTransicion.SetActive(false);
+        Color c = ImagenCambiarEscena.color;
+        c.a = 0f;
+        ImagenCambiarEscena.color = c;
+    }
     void Start()
     {
         MostrarNave();
+        
     }
     public void MostrarNave()
     {
@@ -44,6 +62,23 @@ public class Select : MonoBehaviour
     void Update()
     {
         contenedorEnEscena.transform.Rotate(0f, velocidadGiro * Time.deltaTime, 0f, Space.World);
+    }
+    public IEnumerator TransicionDeEscena()
+    {
+        Cursor.lockState = CursorLockMode.Locked;
+        canvasTransicion.SetActive(true);
+        Color c = ImagenCambiarEscena.color;
+        float alpha = c.a;
+        while (alpha < 1f)
+        {
+            alpha += Time.deltaTime * SpeedImagenTransicion;
+            c.a = Mathf.Clamp01(alpha);
+            ImagenCambiarEscena.color = c;
+            yield return null;
+        }
+        yield return new WaitForSeconds(tiempo);
+        SceneManager.LoadScene(1);
+  
     }
 
 }

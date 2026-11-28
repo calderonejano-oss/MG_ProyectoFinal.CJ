@@ -19,10 +19,15 @@ public class InteractiveUI : MonoBehaviour
     }
     void OnTriggerEnter(Collider other)
     {
-        if (other.CompareTag("Player"))
+        if (other.CompareTag("Player") && misiones.estadoActual != Misiones.EstadoMision.MisionActiva)
         {
             canvasMisiones.SetActive(true);
             Eactiva = true;
+        }
+        else if (other.CompareTag("Player"))
+        {
+            canvasMisiones.SetActive(false);
+            Eactiva = false;
         }
     }
     void OnTriggerExit(Collider other)
@@ -35,9 +40,10 @@ public class InteractiveUI : MonoBehaviour
     }
     public void ActivarMision()
     {
-        if (Eactiva == true && Input.GetKeyDown(KeyCode.E))
+        if (Eactiva == true && Input.GetKeyDown(KeyCode.E)&& misiones.estadoActual == Misiones.EstadoMision.SinMision)
         {
             misiones.MostrarMision();
+            canvasMisiones.SetActive(false);
         }
     }
 }

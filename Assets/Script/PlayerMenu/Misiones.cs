@@ -1,3 +1,4 @@
+using System.Collections;
 using Unity.Mathematics;
 using UnityEngine;
 
@@ -7,12 +8,20 @@ public class Misiones : MonoBehaviour
     public Material[] MaterialesParticulas;
     public ParticleSystemRenderer particulasRenderer;
     public Transform SpawnPointMisones;
-    public int indice;
+    [SerializeField]private int indice;
     public GameObject MisionEnEscena;
-    public float scala = 0.65f;
-    public float position = 2;
-    public float rotation = 180;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    [SerializeField]private float scala = 0.65f;
+    [SerializeField]private float position = 2;
+    [SerializeField]private float rotation = 180;
+
+    public enum EstadoMision
+    {
+        SinMision,
+        MisionActiva,
+        MisionCompletada
+    }
+    public EstadoMision estadoActual = EstadoMision.SinMision;
+
     void Start()
     {
         
@@ -44,5 +53,13 @@ public class Misiones : MonoBehaviour
             MisionEnEscena.transform.localScale = new Vector3(scala,scala,scala);
             MisionEnEscena.transform.position = new Vector3(SpawnPointMisones.position.x,2.2f,SpawnPointMisones.position.z);
         }
+        estadoActual = EstadoMision.MisionActiva;
+    }
+    IEnumerator CompletarMision()
+    {
+        estadoActual = EstadoMision.MisionCompletada;
+        yield return new WaitForSeconds(2f);
+        Destroy(MisionEnEscena);
+        estadoActual = EstadoMision.SinMision;
     }
 }

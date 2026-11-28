@@ -9,6 +9,10 @@ public class CamaraSelectShip : MonoBehaviour
     {
         
     }
+    void Awake()
+    {
+        camaraSelectShip.SetActive(false);
+    }
 
     // Update is called once per frame
     void Update()

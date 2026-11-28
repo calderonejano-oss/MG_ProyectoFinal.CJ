@@ -1,4 +1,7 @@
+using System.Collections;
 using UnityEngine;
+using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
 public class Botones : MonoBehaviour
 {   
@@ -8,7 +11,6 @@ public class Botones : MonoBehaviour
     {
         
     }
-
     // Update is called once per frame
     void Update()
     {
@@ -22,4 +24,9 @@ public class Botones : MonoBehaviour
     {
         selectscript.NaveAnterior();
     }
+    public void CambiarDeEscena()
+    {
+        StartCoroutine(selectscript.TransicionDeEscena());
+    }
+    
 }
