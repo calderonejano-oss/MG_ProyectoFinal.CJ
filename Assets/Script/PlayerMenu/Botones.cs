@@ -6,6 +6,7 @@ using UnityEngine.UI;
 public class Botones : MonoBehaviour
 {   
     public Select selectscript;
+    public Misiones misionesscript;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -26,6 +27,11 @@ public class Botones : MonoBehaviour
     }
     public void CambiarDeEscena()
     {
+        if (misionesscript.estadoActual != Misiones.EstadoMision.MisionActiva)
+        {
+            Debug.Log("No tenés ninguna misión activa.");
+            return;
+        }
         StartCoroutine(selectscript.TransicionDeEscena());
     }
     

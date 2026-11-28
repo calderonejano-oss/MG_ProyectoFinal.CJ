@@ -821,6 +821,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Botones
   selectscript: {fileID: 1498167472}
+  misionesscript: {fileID: 0}
 --- !u!4 &187718764 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8968241764594364466, guid: 7c2ecfdc23bfd4603a591a2c9e5c8a92, type: 3}
@@ -2327,6 +2328,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Botones
   selectscript: {fileID: 1498167472}
+  misionesscript: {fileID: 0}
 --- !u!114 &858397930
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4551,6 +4553,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Botones
   selectscript: {fileID: 1498167472}
+  misionesscript: {fileID: 198499090}
 --- !u!1001 &1738367212
 PrefabInstance:
   m_ObjectHideFlags: 0
