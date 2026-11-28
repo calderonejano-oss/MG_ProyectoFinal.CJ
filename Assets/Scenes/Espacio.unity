@@ -843,17 +843,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 4978402937430596287, guid: 58f10660ea4734c0b95c493be540fb83, type: 3}
   m_PrefabInstance: {fileID: 8792819013337801558}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &2081446848 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4937739375265513409, guid: 58f10660ea4734c0b95c493be540fb83, type: 3}
-  m_PrefabInstance: {fileID: 8792819013337801558}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 786784c1b67234ec5aefd602444b9a3a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Movimiento
 --- !u!1001 &1068616864500415362
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -976,66 +965,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: -8957201706984281530, guid: 58f10660ea4734c0b95c493be540fb83, type: 3}
-      propertyPath: target
-      value: 
-      objectReference: {fileID: 939459105488664746, guid: 5c894e937eab546c88fa486925929ede, type: 3}
-    - target: {fileID: 188359813648206730, guid: 58f10660ea4734c0b95c493be540fb83, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 188359813648206730, guid: 58f10660ea4734c0b95c493be540fb83, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 188359813648206730, guid: 58f10660ea4734c0b95c493be540fb83, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4937739375265513409, guid: 58f10660ea4734c0b95c493be540fb83, type: 3}
-      propertyPath: Speed
-      value: 30
-      objectReference: {fileID: 0}
-    - target: {fileID: 4937739375265513409, guid: 58f10660ea4734c0b95c493be540fb83, type: 3}
-      propertyPath: SpeedRoll
-      value: 4
-      objectReference: {fileID: 0}
-    - target: {fileID: 4937739375265513409, guid: 58f10660ea4734c0b95c493be540fb83, type: 3}
-      propertyPath: SpeedSide
-      value: 26
-      objectReference: {fileID: 0}
-    - target: {fileID: 4937739375265513409, guid: 58f10660ea4734c0b95c493be540fb83, type: 3}
-      propertyPath: ForcedashS
-      value: 0.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 4937739375265513409, guid: 58f10660ea4734c0b95c493be540fb83, type: 3}
-      propertyPath: ForceSprint
-      value: 20
-      objectReference: {fileID: 0}
-    - target: {fileID: 4937739375265513409, guid: 58f10660ea4734c0b95c493be540fb83, type: 3}
-      propertyPath: SpeedCamare
-      value: 14
-      objectReference: {fileID: 0}
-    - target: {fileID: 4937739375265513409, guid: 58f10660ea4734c0b95c493be540fb83, type: 3}
-      propertyPath: SpeedUpUnder
-      value: 24
-      objectReference: {fileID: 0}
-    - target: {fileID: 4937739375265513409, guid: 58f10660ea4734c0b95c493be540fb83, type: 3}
-      propertyPath: sideDashForce
-      value: 1.5
-      objectReference: {fileID: 0}
-    - target: {fileID: 4937739375265513409, guid: 58f10660ea4734c0b95c493be540fb83, type: 3}
-      propertyPath: SpeedAceleration
-      value: 100
-      objectReference: {fileID: 0}
-    - target: {fileID: 4937739375265513409, guid: 58f10660ea4734c0b95c493be540fb83, type: 3}
-      propertyPath: SpeedMultiplicar
-      value: 2
-      objectReference: {fileID: 0}
-    - target: {fileID: 4937739375265513409, guid: 58f10660ea4734c0b95c493be540fb83, type: 3}
-      propertyPath: DurationDashAceleration
-      value: 3
-      objectReference: {fileID: 0}
     - target: {fileID: 4978402937430596287, guid: 58f10660ea4734c0b95c493be540fb83, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -1084,18 +1013,6 @@ PrefabInstance:
       propertyPath: cam
       value: 
       objectReference: {fileID: 2056933465}
-    - target: {fileID: 8896939902808663583, guid: 58f10660ea4734c0b95c493be540fb83, type: 3}
-      propertyPath: m_Enabled
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8896939902808663583, guid: 58f10660ea4734c0b95c493be540fb83, type: 3}
-      propertyPath: movimiento
-      value: 
-      objectReference: {fileID: 2081446848}
-    - target: {fileID: 8896939902808663583, guid: 58f10660ea4734c0b95c493be540fb83, type: 3}
-      propertyPath: orientation
-      value: 
-      objectReference: {fileID: 2081446846}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
