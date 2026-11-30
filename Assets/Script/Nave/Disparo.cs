@@ -1,29 +1,55 @@
 using System;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class Disparo : MonoBehaviour
 {
-    [SerializeField] private Transform[] SpawnBalas;
-    [SerializeField] private GameObject[] prefabs;
-    [SerializeField] private float bulletForce;
-    public Rigidbody rb;
     
-    
+    public GameObject[] prefabBala;
+    public Transform[] puntosDisparo;
+    public int indiceMunicion;
+    public float ForceBala;
+    public float tiempoDEvida;
+    public bool puedeDisparar;
+    public GameObject PlayerMenuPref;
+
     void Start()
     {
-        rb = GetComponent<Rigidbody>();
-    
+        string nombreEscena = SceneManager.GetActiveScene().name;
+
+        if (nombreEscena.Contains("Menu"))
+        {
+            puedeDisparar = false;
+        }
+        if(nombreEscena.Contains("Espacio"))
+        {
+            puedeDisparar = true;
+        }
+        if (puntosDisparo.Length == 2)
+        {
+            indiceMunicion = 0;
+        }
+        else if (puntosDisparo.Length == 4)
+        {
+            indiceMunicion = 1;
+        }
+        else if (puntosDisparo.Length == 6)
+        {
+            indiceMunicion = 2;
+        }
     }
     void Update()
     {
-        if (Input.GetMouseButtonDown(0))
+        if (Input.GetMouseButtonDown(0) && puedeDisparar == true)
         {
-            GameObject balaLeft = Instantiate(prefabs[0], SpawnBalas[0].position, SpawnBalas[0].rotation);
-            balaLeft.GetComponent<Rigidbody>().AddForce(SpawnBalas[0].forward * bulletForce, ForceMode.Impulse);
-            GameObject balaRight = Instantiate(prefabs[1], SpawnBalas[1].position, SpawnBalas[1].rotation);
-            balaRight.GetComponent<Rigidbody>().AddForce(SpawnBalas[1].forward * bulletForce, ForceMode.Impulse);
+            for (int i = 0; i < puntosDisparo.Length; i++)
+            {
+                GameObject bala = Instantiate(prefabBala[indiceMunicion], puntosDisparo[i].position, puntosDisparo[i].rotation);
+                bala.GetComponent<Rigidbody>().AddForce(puntosDisparo[i].forward * ForceBala, ForceMode.Impulse);
+                Destroy(bala, tiempoDEvida);
+            
+            }
         }
-        
     }
    
 }

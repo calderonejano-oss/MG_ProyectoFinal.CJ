@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 5807162458566458394}
   - component: {fileID: 2703142962258411541}
   - component: {fileID: 941802425549917681}
+  - component: {fileID: 7842719329810822951}
   m_Layer: 0
   m_Name: municion1
   m_TagString: Untagged
@@ -68,7 +69,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
+  - {fileID: 2100000, guid: 8a64d3a9d40704c18a0fa22244400a2a, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -140,3 +141,16 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &7842719329810822951
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8855256989536286895}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d631b7dbc0e714100b52b32c5c3ab9e7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: "Assembly-CSharp::Dan\u0303oBala"
+  "Da\xF1oBala": 20

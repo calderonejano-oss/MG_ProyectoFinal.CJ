@@ -33,6 +33,7 @@ public class Botones : MonoBehaviour
             return;
         }
         StartCoroutine(selectscript.TransicionDeEscena());
+        
     }
     
 }

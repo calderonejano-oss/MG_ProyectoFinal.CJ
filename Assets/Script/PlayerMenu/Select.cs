@@ -69,6 +69,8 @@ public class Select : MonoBehaviour
         canvasTransicion.SetActive(true);
         Color c = ImagenCambiarEscena.color;
         float alpha = c.a;
+        PlayerPrefs.SetInt("NaveSeleccionada", indice);
+        PlayerPrefs.Save();
         while (alpha < 1f)
         {
             alpha += Time.deltaTime * SpeedImagenTransicion;

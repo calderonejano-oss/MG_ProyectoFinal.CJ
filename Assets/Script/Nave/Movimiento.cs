@@ -6,7 +6,8 @@ using UnityEngine;
 public class Movimiento : MonoBehaviour
 {
     public Rigidbody rb;
-    public Transform visualModel;
+    
+    public NaveSeleccionada naveSeleccionada;
 
     [Header("Velocidad")]
     [SerializeField] private float Speed;
@@ -30,7 +31,6 @@ public class Movimiento : MonoBehaviour
 
     [Header("Dash Lateral y Giro")]
     [SerializeField] private float sideDashForce;    
-    
     [SerializeField] private float DurationDashAceleration;
 
     [SerializeField,TextArea] private string Descripcion;
@@ -98,18 +98,19 @@ public class Movimiento : MonoBehaviour
         Debug.Log("DashD");
         StartCoroutine(GirarRoll(360f, 0.5f)); 
     }
-   System.Collections.IEnumerator GirarRoll(float anguloTotal, float duracion)
+    IEnumerator GirarRoll(float anguloTotal, float duracion)
     {
+        Transform modeloActual = naveSeleccionada.naveInstanciada.transform;
         float tiempoElapsed = 0f;
-        Quaternion rotacionInicial = visualModel.localRotation;
+        Quaternion rotacionInicial = modeloActual.localRotation;
 
         while (tiempoElapsed < duracion)
         {
             float anguloActual = Mathf.Lerp(0f, anguloTotal, tiempoElapsed / duracion);
-            visualModel.localRotation = rotacionInicial * Quaternion.Euler(0f, anguloActual, 0f);
+            modeloActual.localRotation = rotacionInicial * Quaternion.Euler(0f, 0f, -anguloActual);
             tiempoElapsed += Time.deltaTime;
             yield return null;
         }
-        visualModel.localRotation = rotacionInicial;
+        modeloActual.localRotation = rotacionInicial;
     }
 }
