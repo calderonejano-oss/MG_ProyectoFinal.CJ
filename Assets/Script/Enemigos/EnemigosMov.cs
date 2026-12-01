@@ -19,9 +19,8 @@ public class EnemigosMov : MonoBehaviour
     public float velocidad = 6f;
     public float velocidadGiro = 5f;
     public float fuerzaSubirBajar = 2f;
-    public float frecuenciaSubirBajar = 2f;
     public float fuerzaCostados = 2f;
-    public float frecuenciaCostados = 1.5f;
+   
 
     void Update()
     {
@@ -38,8 +37,8 @@ public class EnemigosMov : MonoBehaviour
         Quaternion rotacionDeseada = Quaternion.LookRotation(direccionJugador);
         transform.rotation = Quaternion.Slerp(transform.rotation, rotacionDeseada, velocidadGiro * Time.deltaTime);
 
-        float subidaBajada = Mathf.Sin(Time.time * frecuenciaSubirBajar) * fuerzaSubirBajar;
-        float costados = Mathf.Cos(Time.time * frecuenciaCostados) * fuerzaCostados;
+        float subidaBajada = Mathf.Sin(Time.deltaTime) * fuerzaSubirBajar;
+        float costados = Mathf.Cos(Time.deltaTime) * fuerzaCostados;
 
         Vector3 movimientoExtra = (Vector3.up * subidaBajada) + (transform.right * costados);
         transform.position += (direccionJugador * velocidad + movimientoExtra) * Time.deltaTime;

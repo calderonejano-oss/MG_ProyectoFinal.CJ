@@ -755,6 +755,128 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 7.401435}
   m_Center: {x: 0, y: 0, z: 0.073887825}
+--- !u!1001 &1129023666294233406
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2311547944454657056, guid: 4da34d0b1ac564585ba67ae4e366d502, type: 3}
+      propertyPath: objetivo
+      value: 
+      objectReference: {fileID: 2081446846}
+    - target: {fileID: 7686902066452765489, guid: 4da34d0b1ac564585ba67ae4e366d502, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -17.39598
+      objectReference: {fileID: 0}
+    - target: {fileID: 7686902066452765489, guid: 4da34d0b1ac564585ba67ae4e366d502, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 10.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 7686902066452765489, guid: 4da34d0b1ac564585ba67ae4e366d502, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 33.86214
+      objectReference: {fileID: 0}
+    - target: {fileID: 7686902066452765489, guid: 4da34d0b1ac564585ba67ae4e366d502, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7686902066452765489, guid: 4da34d0b1ac564585ba67ae4e366d502, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7686902066452765489, guid: 4da34d0b1ac564585ba67ae4e366d502, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7686902066452765489, guid: 4da34d0b1ac564585ba67ae4e366d502, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7686902066452765489, guid: 4da34d0b1ac564585ba67ae4e366d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7686902066452765489, guid: 4da34d0b1ac564585ba67ae4e366d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7686902066452765489, guid: 4da34d0b1ac564585ba67ae4e366d502, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7796801989858910531, guid: 4da34d0b1ac564585ba67ae4e366d502, type: 3}
+      propertyPath: m_Name
+      value: Enemigo2
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 4da34d0b1ac564585ba67ae4e366d502, type: 3}
+--- !u!1001 &5962251863821868686
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 3065259061701932873, guid: 5c709b34098ef42df82e001dbdc6d2ab, type: 3}
+      propertyPath: m_Name
+      value: Enemigo3
+      objectReference: {fileID: 0}
+    - target: {fileID: 7216914130722488891, guid: 5c709b34098ef42df82e001dbdc6d2ab, type: 3}
+      propertyPath: objetivo
+      value: 
+      objectReference: {fileID: 2081446846}
+    - target: {fileID: 7977096975857025817, guid: 5c709b34098ef42df82e001dbdc6d2ab, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -13.47094
+      objectReference: {fileID: 0}
+    - target: {fileID: 7977096975857025817, guid: 5c709b34098ef42df82e001dbdc6d2ab, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 12.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7977096975857025817, guid: 5c709b34098ef42df82e001dbdc6d2ab, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 75.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 7977096975857025817, guid: 5c709b34098ef42df82e001dbdc6d2ab, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7977096975857025817, guid: 5c709b34098ef42df82e001dbdc6d2ab, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7977096975857025817, guid: 5c709b34098ef42df82e001dbdc6d2ab, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7977096975857025817, guid: 5c709b34098ef42df82e001dbdc6d2ab, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7977096975857025817, guid: 5c709b34098ef42df82e001dbdc6d2ab, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7977096975857025817, guid: 5c709b34098ef42df82e001dbdc6d2ab, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7977096975857025817, guid: 5c709b34098ef42df82e001dbdc6d2ab, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 5c709b34098ef42df82e001dbdc6d2ab, type: 3}
 --- !u!1001 &6689533993075189064
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -807,9 +929,17 @@ PrefabInstance:
       propertyPath: objetivo
       value: 
       objectReference: {fileID: 2081446846}
+    - target: {fileID: 5025434654378901157, guid: 29ee0a0e1432c4346ae508e00974d1ed, type: 3}
+      propertyPath: velocidad
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5025434654378901157, guid: 29ee0a0e1432c4346ae508e00974d1ed, type: 3}
+      propertyPath: velocidadGiro
+      value: 8
+      objectReference: {fileID: 0}
     - target: {fileID: 8106754321900206346, guid: 29ee0a0e1432c4346ae508e00974d1ed, type: 3}
       propertyPath: m_Name
-      value: EnemigoMov
+      value: EnemigoMov1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -891,3 +1021,5 @@ SceneRoots:
   - {fileID: 2056933465}
   - {fileID: 8792819013337801558}
   - {fileID: 6689533993075189064}
+  - {fileID: 1129023666294233406}
+  - {fileID: 5962251863821868686}
