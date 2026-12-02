@@ -177,9 +177,7 @@ MonoBehaviour:
   velocidad: 6
   velocidadGiro: 5
   fuerzaSubirBajar: 2
-  frecuenciaSubirBajar: 2
   fuerzaCostados: 2
-  frecuenciaCostados: 1.5
 --- !u!1001 &2455688488145907973
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -191,6 +189,10 @@ PrefabInstance:
     - target: {fileID: 1528543826248096, guid: 0eb1dc9b0d8505f45a18313076e1e653, type: 3}
       propertyPath: m_Name
       value: BioTorpedoWhite
+      objectReference: {fileID: 0}
+    - target: {fileID: 1528543826248096, guid: 0eb1dc9b0d8505f45a18313076e1e653, type: 3}
+      propertyPath: m_TagString
+      value: Enemy
       objectReference: {fileID: 0}
     - target: {fileID: 4365625331430498, guid: 0eb1dc9b0d8505f45a18313076e1e653, type: 3}
       propertyPath: m_LocalScale.x
