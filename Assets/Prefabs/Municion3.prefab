@@ -12,11 +12,11 @@ GameObject:
   - component: {fileID: 6846030211514081087}
   - component: {fileID: 5695141231995445531}
   - component: {fileID: 7995097340755851821}
-  - component: {fileID: 7650752016979033895}
   - component: {fileID: 7809432391428714927}
+  - component: {fileID: 7185190874403814679}
   m_Layer: 0
   m_Name: Municion3
-  m_TagString: Untagged
+  m_TagString: Gun3
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -31,7 +31,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: -17.39598, y: -2.41, z: 33.86214}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.5, y: 0.5, z: 0.5}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 4709342274729449661}
@@ -115,19 +115,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &7650752016979033895
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2454336188777650992}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d631b7dbc0e714100b52b32c5c3ab9e7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: "Assembly-CSharp::Dan\u0303oBala"
-  "Da\xF1oBala": 5
 --- !u!54 &7809432391428714927
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -155,6 +142,18 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &7185190874403814679
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2454336188777650992}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9c3916c45479c40de949256e9573d28c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: "Assembly-CSharp::BalaDan\u0303o"
 --- !u!1 &7482953870966150063
 GameObject:
   m_ObjectHideFlags: 0
@@ -280,6 +279,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 22e6f45b7fd994e87b3e995bee2ab9f6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TargetDisparo
-  velocidadHaciaTarget: 100
+  velocidadHaciaTarget: 34
   target: {fileID: 4621312408105652300}
   rb: {fileID: 7809432391428714927}

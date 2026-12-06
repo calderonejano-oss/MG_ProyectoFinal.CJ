@@ -421,6 +421,33 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 7708292900738178269, guid: 58f10660ea4734c0b95c493be540fb83, type: 3}
   m_PrefabInstance: {fileID: 8792819013337801558}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &743868705 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2454802201415676069, guid: 29ee0a0e1432c4346ae508e00974d1ed, type: 3}
+  m_PrefabInstance: {fileID: 6689533993075189064}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &743868709
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 743868705}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 1
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4300000, guid: 7684aa101ccc34e43b3a50a6a375c9b1, type: 3}
 --- !u!1 &832575517
 GameObject:
   m_ObjectHideFlags: 0
@@ -893,6 +920,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3018667752666374028, guid: 29ee0a0e1432c4346ae508e00974d1ed, type: 3}
+      propertyPath: dan
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 3018667752666374028, guid: 29ee0a0e1432c4346ae508e00974d1ed, type: 3}
+      propertyPath: vida
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 4999681972387873346, guid: 29ee0a0e1432c4346ae508e00974d1ed, type: 3}
       propertyPath: m_LocalPosition.x
       value: -3.88022
@@ -952,7 +987,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2454802201415676069, guid: 29ee0a0e1432c4346ae508e00974d1ed, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 743868709}
   m_SourcePrefab: {fileID: 100100000, guid: 29ee0a0e1432c4346ae508e00974d1ed, type: 3}
 --- !u!1001 &8792819013337801558
 PrefabInstance:

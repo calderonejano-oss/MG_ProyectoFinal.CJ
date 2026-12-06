@@ -8,7 +8,6 @@ public class TargetDisparo : MonoBehaviour
         
     }
     public float velocidadHaciaTarget;
-
     public Transform target;
     public Rigidbody rb;
     // Update is called once per frame
@@ -24,7 +23,7 @@ public class TargetDisparo : MonoBehaviour
             target = other.transform;
             rb.linearVelocity = Vector3.zero; 
             Vector3 direccion = (target.position - transform.position).normalized;
-            rb.AddForce(direccion * velocidadHaciaTarget, ForceMode.Impulse);
+            rb.AddForce(direccion * velocidadHaciaTarget , ForceMode.VelocityChange);
         }
     }
 }

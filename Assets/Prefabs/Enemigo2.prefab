@@ -434,6 +434,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 1062015658370612, guid: e18a33b201b7d4b41a22a039bc5602bb, type: 3}
       insertIndex: -1
       addedObject: {fileID: 3380181475295666576}
+    - targetCorrespondingSourceObject: {fileID: 1062015658370612, guid: e18a33b201b7d4b41a22a039bc5602bb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6910526586002879705}
   m_SourcePrefab: {fileID: 100100000, guid: e18a33b201b7d4b41a22a039bc5602bb, type: 3}
 --- !u!4 &2630995210669818096 stripped
 Transform:
@@ -466,3 +469,19 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.9192554
   m_Center: {x: 0, y: -0.098113626, z: -0.30684307}
+--- !u!114 &6910526586002879705
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2634747685993090166}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 87e8431628ada4f66ae6494f62a93bbf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Vida
+  vidaEnemigo: 100
+  Gun1: 10
+  Gun2: 5
+  Gun3: 2

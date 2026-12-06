@@ -6,6 +6,10 @@ TagManager:
   tags:
   - Rock
   - Enemy
+  - Gun1
+  - Gun2
+  - Gun3
+  - Gun
   layers:
   - Default
   - TransparentFX

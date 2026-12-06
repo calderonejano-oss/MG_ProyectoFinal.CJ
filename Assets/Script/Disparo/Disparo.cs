@@ -37,6 +37,7 @@ public class Disparo : MonoBehaviour
         {
             indiceMunicion = 2;
         }
+ 
     }
     void Update()
     {
@@ -51,5 +52,4 @@ public class Disparo : MonoBehaviour
             }
         }
     }
-   
 }
