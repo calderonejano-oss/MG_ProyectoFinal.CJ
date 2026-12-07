@@ -15,7 +15,6 @@ public class VidaRock : MonoBehaviour
     public float Gun3;
     public GameObject gameObjectprefab;
     public GameObject efectodeexplosion;
-    public Fracture fracture;
     // Update is called once per frame
     void Update()
     {
@@ -23,7 +22,6 @@ public class VidaRock : MonoBehaviour
         {
             
             Instantiate(efectodeexplosion,transform.position,quaternion.identity);
-            fracture.FractureObject();
             Destroy(gameObjectprefab);
         }
        
