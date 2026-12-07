@@ -1,3 +1,4 @@
+using Unity.Mathematics;
 using UnityEngine;
 
 public class Vida : MonoBehaviour
@@ -11,14 +12,18 @@ public class Vida : MonoBehaviour
     public float Gun1;
     public float Gun2;
     public float Gun3;
-
+    public GameObject gameObjectprefab;
+    public GameObject efectodeexplosion;
     // Update is called once per frame
     void Update()
     {
         if (vidaEnemigo <= 0)
         {
-            Destroy(gameObject);
+            
+            Instantiate(efectodeexplosion,transform.position,quaternion.identity);
+            Destroy(gameObjectprefab);
         }
+       
     }
     void OnCollisionEnter(Collision collision)
     {

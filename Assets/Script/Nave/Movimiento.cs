@@ -15,7 +15,7 @@ public class Movimiento : MonoBehaviour
     [SerializeField] private float SpeedRoll;
     [SerializeField] private float SpeedUpUnder;
     [SerializeField] private float SpeedCamare;
-    [SerializeField] private float SpeedAceleration;
+   
 
     // Input
     float horizontal;
@@ -26,9 +26,9 @@ public class Movimiento : MonoBehaviour
     float mouseInputY;
 
     [Header("Dash")]
-    [SerializeField] private float ForceDash;
     [SerializeField] private float ForcedashS;
-
+    [SerializeField] private float SpeedAceleration;
+    
     [Header("Dash Lateral y Giro")]
     [SerializeField] private float sideDashForce;    
     [SerializeField] private float DurationDashAceleration;
@@ -58,7 +58,6 @@ public class Movimiento : MonoBehaviour
 
         rb.AddTorque(rb.transform.right * SpeedCamare * mouseInputY * -1 *Time.deltaTime, ForceMode. VelocityChange); 
         rb.AddTorque(rb.transform.up * SpeedCamare * mouseInputX * Time.deltaTime, ForceMode. VelocityChange);
-        if (Input.GetKeyDown(KeyCode.LeftShift)&& Input.GetKey(KeyCode.W)){StartCoroutine(sprintW());}
         if (Input.GetKeyDown(KeyCode.LeftShift)&& Input.GetKey(KeyCode.A)){DashA();}
         if (Input.GetKeyDown(KeyCode.LeftShift)&& Input.GetKey(KeyCode.D)){DashD();}
         if (Input.GetKeyDown(KeyCode.LeftShift)&& Input.GetKey(KeyCode.S)){sprintS();}
@@ -71,7 +70,7 @@ public class Movimiento : MonoBehaviour
         rb.AddForce(rb.transform.TransformDirection(Vector3.down) * UpYUnderInput * SpeedUpUnder*Time.deltaTime, ForceMode.VelocityChange);
         rb.AddTorque(rb.transform.forward * SpeedRoll * RollInput * Time.deltaTime, ForceMode.VelocityChange);
     }
-    IEnumerator sprintW()
+    public IEnumerator sprintW()
     {
         rb.AddForce(gameObject.transform.forward*Speed*sideDashForce,ForceMode.VelocityChange);
         Debug.Log("sprinthecho");
