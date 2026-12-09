@@ -15,7 +15,7 @@ RenderSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 10
   m_Fog: 1
-  m_FogColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  m_FogColor: {r: 0.084905684, g: 0.084905684, b: 0.084905684, a: 1}
   m_FogMode: 3
   m_FogDensity: 0.006
   m_LinearFogStart: 0
@@ -25,8 +25,8 @@ RenderSettings:
   m_AmbientGroundColor: {r: 0.047, g: 0.043, b: 0.035, a: 1}
   m_AmbientIntensity: 1
   m_AmbientMode: 3
-  m_SubtractiveShadowColor: {r: 0.5372549, g: 0.54901963, b: 0.57254905, a: 1}
-  m_SkyboxMaterial: {fileID: 2100000, guid: 3e8bc5155c4c9ed46a63ac64c06408f3, type: 2}
+  m_SubtractiveShadowColor: {r: 0.08627451, g: 0.08627451, b: 0.08627451, a: 1}
+  m_SkyboxMaterial: {fileID: 2100000, guid: fa60204bdd9052ad6f1d4ac7941de4e7, type: 2}
   m_HaloStrength: 0.5
   m_FlareStrength: 1
   m_FlareFadeSpeed: 3
@@ -1503,57 +1503,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 379785de5e39005469c875710d3cc5a7, type: 3}
---- !u!1 &1881012784
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1881012786}
-  - component: {fileID: 1881012785}
-  m_Layer: 0
-  m_Name: spawnnavemision
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &1881012785
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1881012784}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4c4874691de464a2288999d7e79039c0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::NaveSeleccionada
-  prefabsNaves:
-  - {fileID: 4551001343671999574, guid: 38e280d5f087064468eb33afa854b684, type: 3}
-  - {fileID: 8310193472532158436, guid: dcdbafa8386db084794d27ea12244cf3, type: 3}
-  - {fileID: 1158561113003540375, guid: 70bc6b6358059e04bbf40b0ecb70b375, type: 3}
-  puntoSpawnNave: {fileID: 1881012786}
-  naveInstanciada: {fileID: 0}
-  indiceNave: 0
---- !u!4 &1881012786
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1881012784}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -58.32418, y: 3.57, z: -38.19702}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1884513310
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1855,6 +1804,63 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 61a6b3a108030e54ba372fe7097916d0, type: 3}
+--- !u!1001 &2302592719805678603
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1084044287967910463, guid: 9c835d76cb1b04e329d54432176c5bb7, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -58.32418
+      objectReference: {fileID: 0}
+    - target: {fileID: 1084044287967910463, guid: 9c835d76cb1b04e329d54432176c5bb7, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.57
+      objectReference: {fileID: 0}
+    - target: {fileID: 1084044287967910463, guid: 9c835d76cb1b04e329d54432176c5bb7, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -38.19702
+      objectReference: {fileID: 0}
+    - target: {fileID: 1084044287967910463, guid: 9c835d76cb1b04e329d54432176c5bb7, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1084044287967910463, guid: 9c835d76cb1b04e329d54432176c5bb7, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1084044287967910463, guid: 9c835d76cb1b04e329d54432176c5bb7, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1084044287967910463, guid: 9c835d76cb1b04e329d54432176c5bb7, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1084044287967910463, guid: 9c835d76cb1b04e329d54432176c5bb7, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1084044287967910463, guid: 9c835d76cb1b04e329d54432176c5bb7, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1084044287967910463, guid: 9c835d76cb1b04e329d54432176c5bb7, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5300273599454399080, guid: 9c835d76cb1b04e329d54432176c5bb7, type: 3}
+      propertyPath: m_Name
+      value: spawnnavemision
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 9c835d76cb1b04e329d54432176c5bb7, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -1864,7 +1870,7 @@ SceneRoots:
   - {fileID: 1914738934}
   - {fileID: 325215535}
   - {fileID: 773022977}
-  - {fileID: 1881012786}
+  - {fileID: 2302592719805678603}
   - {fileID: 401193215}
   - {fileID: 1015014102}
   - {fileID: 371972260}

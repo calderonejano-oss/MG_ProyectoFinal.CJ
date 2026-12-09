@@ -37,6 +37,8 @@ public class Misiones : MonoBehaviour
         Destroy(MisionEnEscena);
         indice = UnityEngine.Random.Range(0, MisionesPrefabs.Length);
         MisionEnEscena = Instantiate(MisionesPrefabs[indice], SpawnPointMisones.position, SpawnPointMisones.rotation);
+        PlayerPrefs.SetInt("misionseleccionada", indice);
+        PlayerPrefs.Save();
         particulasRenderer.material = MaterialesParticulas[indice];
         if(indice == 1)
         {
