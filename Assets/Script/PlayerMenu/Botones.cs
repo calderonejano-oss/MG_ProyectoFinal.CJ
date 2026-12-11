@@ -33,7 +33,10 @@ public class Botones : MonoBehaviour
             return;
         }
         StartCoroutine(selectscript.TransicionDeEscena());
-        
+    }
+    public void menuaincio()
+    {
+        SceneManager.LoadScene(0);
     }
     
 }

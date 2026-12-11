@@ -9,6 +9,7 @@ public class RangoDeVision : MonoBehaviour
     }
 
     public EnemigosMov enemigosMov;
+    public GameObject canvavida;
     // Update is called once per frame
     void Update()
     {
@@ -19,6 +20,7 @@ public class RangoDeVision : MonoBehaviour
         if (other.CompareTag("Player"))
         {
             enemigosMov.EntrarEnRango();
+            canvavida.SetActive(true);
         }
     }
     void OnTriggerExit(Collider other)
@@ -26,6 +28,7 @@ public class RangoDeVision : MonoBehaviour
         if (other.CompareTag("Player"))
         {
             enemigosMov.SalirDeRango();
+            canvavida.SetActive(false);
         }
     }
 }
