@@ -11,8 +11,9 @@ GameObject:
   - component: {fileID: 4978402937430596287}
   - component: {fileID: 7695179827281387576}
   - component: {fileID: 4937739375265513409}
-  - component: {fileID: 8896939902808663583}
   - component: {fileID: 6194303723676478107}
+  - component: {fileID: 213549930832757469}
+  - component: {fileID: 7083368207038749601}
   m_Layer: 0
   m_Name: PlayerVacio
   m_TagString: Player
@@ -81,30 +82,11 @@ MonoBehaviour:
   SpeedRoll: 4
   SpeedUpUnder: 24
   SpeedCamare: 14
-  SpeedAceleration: 100
-  ForceDash: 0
   ForcedashS: 0.5
+  SpeedAceleration: 30
   sideDashForce: 1.5
   DurationDashAceleration: 3
   Descripcion: 
---- !u!114 &8896939902808663583
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7708292900738178269}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8983a346e0d44430f88e3893214e81c4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Dash
-  movimiento: {fileID: 4937739375265513409}
-  orientation: {fileID: 4978402937430596287}
-  cam: {fileID: 0}
-  dashForce: 50
-  dashDuration: 5
-  dashCooldown: 1
 --- !u!114 &6194303723676478107
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -124,3 +106,42 @@ MonoBehaviour:
   puntoSpawnNave: {fileID: 4978402937430596287}
   naveInstanciada: {fileID: 0}
   indiceNave: 0
+  vidaNave: {fileID: 0}
+--- !u!65 &213549930832757469
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7708292900738178269}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 6.7223587, y: 2.0110593, z: 8.223616}
+  m_Center: {x: -0.2005167, y: -0.2153933, z: -0.33720255}
+--- !u!114 &7083368207038749601
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7708292900738178269}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c561752710f594a2e925fc7b987c1854, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VidaNave
+  vidaNave: 200
+  gunEnemigo: 10
+  naveinstanciada: {fileID: 7708292900738178269}
+  barradevida: {fileID: 0}
+  efectodeexplosion: {fileID: 1828176872806910, guid: 64891a0eb28db934898420d80ca07cb3, type: 3}

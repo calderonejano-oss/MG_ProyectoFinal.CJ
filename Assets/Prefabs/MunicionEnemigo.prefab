@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: 2385836365922494263}
   m_Layer: 0
   m_Name: target
-  m_TagString: Untagged
+  m_TagString: gunEnemigo
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -141,9 +141,10 @@ GameObject:
   - component: {fileID: 4412636654161983951}
   - component: {fileID: 2791207245880771080}
   - component: {fileID: 8823204859774804882}
+  - component: {fileID: 5961750744771838023}
   m_Layer: 0
   m_Name: MunicionEnemigo
-  m_TagString: Untagged
+  m_TagString: gunEnemigo
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -270,6 +271,19 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &5961750744771838023
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7744514221332845469}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ab0e0e4a33794d8698ab2f337d87dcb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::enemigoefectobala
+  efectodeexplosion: {fileID: 1337198075554910, guid: 25c7aa9ad705fe143a4d71c1c8deb7d4, type: 3}
 --- !u!1001 &8413049723567316672
 PrefabInstance:
   m_ObjectHideFlags: 0

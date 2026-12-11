@@ -155,6 +155,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9c3916c45479c40de949256e9573d28c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: "Assembly-CSharp::BalaDan\u0303o"
+  efectodeexplosion: {fileID: 1337198075554910, guid: 25c7aa9ad705fe143a4d71c1c8deb7d4, type: 3}
 --- !u!1 &6263564192309854304
 GameObject:
   m_ObjectHideFlags: 0
