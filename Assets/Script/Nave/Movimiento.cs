@@ -70,6 +70,10 @@ public class Movimiento : MonoBehaviour
         rb.AddForce(rb.transform.TransformDirection(Vector3.down) * UpYUnderInput * SpeedUpUnder*Time.deltaTime, ForceMode.VelocityChange);
         rb.AddTorque(rb.transform.forward * SpeedRoll * RollInput * Time.deltaTime, ForceMode.VelocityChange);
     }
+    public void activarW()
+    {
+        StartCoroutine(sprintW());
+    }
     public IEnumerator sprintW()
     {
         rb.AddForce(gameObject.transform.forward*Speed*sideDashForce,ForceMode.VelocityChange);

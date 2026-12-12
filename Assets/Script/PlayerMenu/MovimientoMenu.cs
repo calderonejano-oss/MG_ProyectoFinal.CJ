@@ -1,4 +1,5 @@
 using System.Data;
+using Unity.Collections;
 using UnityEngine;
 
 public class MovimientoMenu : MonoBehaviour
@@ -25,6 +26,8 @@ public class MovimientoMenu : MonoBehaviour
     [SerializeField]private float SpeedCrouch;
     private  Vector3 scaleOrigini;
     private Vector3 scaleCrouch;  
+    public GameObject canvaESC;
+    private bool esc;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -55,7 +58,20 @@ public class MovimientoMenu : MonoBehaviour
     void Update()
     {
         MyInput();
-
+        if (Input.GetKeyDown(KeyCode.Escape) && esc == false)
+        {
+            canvaESC.SetActive(true);
+            Cursor.lockState = CursorLockMode.None;
+            Cursor.visible = true;
+            esc=true;
+        }
+        else if(Input.GetKeyDown(KeyCode.Escape)&& esc == true)
+        {
+            canvaESC.SetActive(false);
+            Cursor.lockState = CursorLockMode.Locked;
+            Cursor.visible = false;
+            esc=false;
+        }
         // Raycast
         Jump = Physics.Raycast(transform.position, Vector3.down, DistanciaRaycats, GroundJump);
         Color colorRayo = Jump ? Color.green : Color.red;

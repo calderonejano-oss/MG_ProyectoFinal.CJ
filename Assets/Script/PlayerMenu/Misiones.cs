@@ -66,9 +66,10 @@ public class Misiones : MonoBehaviour
         }
         estadoActual = EstadoMision.MisionActiva;
     }
-    IEnumerator CompletarMision()
+    public IEnumerator CompletarMision()
     {
         estadoActual = EstadoMision.MisionCompletada;
+        
         yield return new WaitForSeconds(2f);
         Destroy(MisionEnEscena);
         estadoActual = EstadoMision.SinMision;

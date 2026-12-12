@@ -9,8 +9,9 @@ public class BalaDaño : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Enemy")||collision.gameObject.CompareTag("Rock"))
         {   
-            Instantiate(efectodeexplosion,transform.position,quaternion.identity);
-            Destroy(gameObject);
+            GameObject vfx = Instantiate(efectodeexplosion,transform.position,Quaternion.identity);
+            Destroy(vfx, 2f);
+            Destroy(efectodeexplosion);
         }
     }
 }

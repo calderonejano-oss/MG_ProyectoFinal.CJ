@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 
 public class EnemigosMov : MonoBehaviour
@@ -5,7 +6,14 @@ public class EnemigosMov : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        if (objetivo == null)
+        {
+            GameObject playerObj = GameObject.FindGameObjectWithTag("Player");
+            if (playerObj != null)
+            {
+                objetivo = playerObj.transform;
+            }
+        }
     }
 
     public enum EstadoEnemigo
@@ -29,6 +37,7 @@ public class EnemigosMov : MonoBehaviour
             EnemigoMov();
         }
         else estadoActual = EstadoEnemigo.Esperando;
+
     }
     public void EnemigoMov()
     {
@@ -54,4 +63,5 @@ public class EnemigosMov : MonoBehaviour
         Debug.Log("esperando");
         estadoActual = EstadoEnemigo.Esperando;
     }
+
 }

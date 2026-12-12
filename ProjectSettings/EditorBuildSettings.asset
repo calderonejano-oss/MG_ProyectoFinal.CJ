@@ -6,14 +6,20 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/Menu.unity
+    guid: 31591c6ca86ab43a9a9f1756eb72e21e
+  - enabled: 1
     path: Assets/Scenes/Planeta1Menu.unity
     guid: 7b0562a3e94834708aae744c661815d2
   - enabled: 1
     path: Assets/Scenes/Espacio.unity
     guid: 99c9720ab356a0642a771bea13969a05
   - enabled: 1
-    path: Assets/Scenes/menu.unity
-    guid: 31591c6ca86ab43a9a9f1756eb72e21e
+    path: Assets/Scenes/PlanetaMisionDragon.unity
+    guid: 7220d2dd75cc04c95bc4c1ea2f560d9d
+  - enabled: 1
+    path: Assets/Scenes/mar.unity
+    guid: 0d2b68bfad892489ab18c5210777d472
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0

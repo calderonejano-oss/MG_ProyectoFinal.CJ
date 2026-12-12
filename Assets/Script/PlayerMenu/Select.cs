@@ -79,7 +79,7 @@ public class Select : MonoBehaviour
             yield return null;
         }
         yield return new WaitForSeconds(tiempo);
-        SceneManager.LoadScene(1);
+        SceneManager.LoadScene(2);
   
     }
 

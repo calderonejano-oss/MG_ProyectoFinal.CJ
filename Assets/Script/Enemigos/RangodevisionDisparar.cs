@@ -20,6 +20,7 @@ public class RangodevisionDisparar : MonoBehaviour
         {
             puededisparar = true;
             StartCoroutine(enemigoDisparo.disparo());
+            
         } 
        
     }

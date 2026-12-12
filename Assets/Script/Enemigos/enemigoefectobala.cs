@@ -19,7 +19,8 @@ public class enemigoefectobala : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Player"))
         {   
-            Instantiate(efectodeexplosion,transform.position,quaternion.identity);
+            GameObject  vfx = Instantiate(efectodeexplosion,transform.position,quaternion.identity);
+            Destroy(vfx, 2f);
             Destroy(gameObject);
         }
     }

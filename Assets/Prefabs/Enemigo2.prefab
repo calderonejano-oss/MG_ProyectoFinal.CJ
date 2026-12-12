@@ -322,7 +322,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 300, y: 300, z: 300}
+  m_LocalScale: {x: 170, y: 100, z: 100}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 7686902066452765489}
@@ -417,7 +417,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a8fcd79a588d64afd9aea5831901a01b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RangodevisionDisparar
-  enemigoDisparo: {fileID: 0}
+  enemigoDisparo: {fileID: 6928020181822669662}
   puededisparar: 0
 --- !u!1 &2768396136785234030
 GameObject:
@@ -449,7 +449,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 500, y: 500, z: 500}
+  m_LocalScale: {x: 400, y: 400, z: 400}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 7686902066452765489}
@@ -545,7 +545,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RangoDeVision
   enemigosMov: {fileID: 2311547944454657056}
-  canvavida: {fileID: 0}
+  canvavida: {fileID: 4191417026671751550}
 --- !u!1 &4191417026671751550
 GameObject:
   m_ObjectHideFlags: 0
@@ -750,11 +750,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c291e85a6b2534085825485e74f661f0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemigoDisparo
-  balaEnemigaPrefab: {fileID: 0}
-  puntoDisparo: []
-  speed: 0
-  tiempoEntreDisparos: 0
-  rangodevisionDisparar: {fileID: 0}
+  balaEnemigaPrefab: {fileID: 7744514221332845469, guid: 26ead856f7d1b4ead9d4465b617be4fe, type: 3}
+  puntoDisparo:
+  - {fileID: 2250245430181824952}
+  - {fileID: 6170023641271456330}
+  speed: 100
+  tiempoEntreDisparos: 2
+  rangodevisionDisparar: {fileID: 8998297758165003986}
+  tiempoDEvida: 3
 --- !u!1 &8113385507715466465
 GameObject:
   m_ObjectHideFlags: 0
@@ -1198,10 +1201,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 87e8431628ada4f66ae6494f62a93bbf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Vida
-  vidaEnemigo: 100
+  vidaEnemigo: 300
   Gun1: 10
   Gun2: 5
   Gun3: 2
-  gameObjectprefab: {fileID: 0}
+  gameObjectprefab: {fileID: 7796801989858910531}
   barradevida: {fileID: 3178514446580994065}
-  efectodeexplosion: {fileID: 0}
+  efectodeexplosion: {fileID: 1329845292236604, guid: 9bba9cf244c53c5439505dfc96fdd11c, type: 3}

@@ -11,12 +11,11 @@ GameObject:
   - component: {fileID: 1245133184832190217}
   - component: {fileID: 5764933014773254057}
   - component: {fileID: 1982295420479074681}
-  - component: {fileID: 4603342735211144174}
   - component: {fileID: 299815957704670902}
   - component: {fileID: 7709560127385277098}
   m_Layer: 0
   m_Name: asteroid_mod_02_low
-  m_TagString: Rock
+  m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -31,7 +30,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: -1, y: 0, z: 0}
-  m_LocalScale: {x: 4, y: 4, z: 4}
+  m_LocalScale: {x: 50, y: 50, z: 50}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -93,24 +92,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!114 &4603342735211144174
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4110235094661652557}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 33d93a0e564d04c498d30a9555e3c4c7, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::VidaRock
-  vida: 40
-  Gun1: 5
-  Gun2: 5
-  Gun3: 5
-  gameObjectprefab: {fileID: 4110235094661652557}
-  efectodeexplosion: {fileID: 1121192042590650, guid: e1b08032bec16ba4eb1ae23cbd572664, type: 3}
 --- !u!135 &299815957704670902
 SphereCollider:
   m_ObjectHideFlags: 0

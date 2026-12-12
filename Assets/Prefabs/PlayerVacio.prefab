@@ -141,7 +141,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::VidaNave
   vidaNave: 200
-  gunEnemigo: 10
+  gunEnemigo: 7
+  choqueenemigo: 0
   naveinstanciada: {fileID: 7708292900738178269}
   barradevida: {fileID: 0}
   efectodeexplosion: {fileID: 1828176872806910, guid: 64891a0eb28db934898420d80ca07cb3, type: 3}
