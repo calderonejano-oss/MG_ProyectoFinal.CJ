@@ -7,6 +7,7 @@ public class Botones : MonoBehaviour
 {   
     public Select selectscript;
     public Misiones misionesscript;
+    public GameObject canvaesc;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -37,6 +38,14 @@ public class Botones : MonoBehaviour
     public void menuaincio()
     {
         SceneManager.LoadScene(1);
+    }
+    public void Continuar()
+    {
+        canvaesc.SetActive(false);
+    }
+    public void salir()
+    {
+        SceneManager.LoadScene(0);
     }
     
 }
