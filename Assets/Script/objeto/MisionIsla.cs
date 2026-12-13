@@ -9,13 +9,13 @@ public class MisionIsla : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        int mision = PlayerPrefs.GetInt("MisionActual", 0);
-
-        if (mision == 0)
+        int misiones = PlayerPrefs.GetInt("misionseleccionada", 0);
+        Debug.Log("MisionActual en laberinto: " + misiones);
+        if (misiones == 2)
         {
             modeloTaza.transform.position = puntoSpawn.position;
         }
-        else if (mision == 2)
+        else if (misiones == 0)
         {
             modeloPersona.transform.position = puntoSpawn.position;
         }

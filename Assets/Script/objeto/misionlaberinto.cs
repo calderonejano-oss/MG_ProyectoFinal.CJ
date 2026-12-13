@@ -9,8 +9,8 @@ public class misionlaberinto : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        int mision = PlayerPrefs.GetInt("MisionActual", 0);
-
+        int mision = PlayerPrefs.GetInt("misionseleccionada", 0);
+        Debug.Log("MisionActual en laberinto: " + mision);
         if (mision == 1)
         {
             modelodragon.transform.position = puntoSpawn.position;

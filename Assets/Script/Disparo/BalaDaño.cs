@@ -11,7 +11,7 @@ public class BalaDaño : MonoBehaviour
         {   
             GameObject vfx = Instantiate(efectodeexplosion,transform.position,Quaternion.identity);
             Destroy(vfx, 2f);
-            Destroy(efectodeexplosion);
+            Destroy(gameObject);
         }
     }
 }

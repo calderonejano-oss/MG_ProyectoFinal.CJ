@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 
 public class NaveSeleccionada : MonoBehaviour
@@ -22,4 +23,5 @@ public class NaveSeleccionada : MonoBehaviour
     {
         
     }
+    
 }
