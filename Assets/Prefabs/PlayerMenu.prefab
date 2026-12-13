@@ -44,7 +44,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 91ad3a5ae4ccc43a4bcca83c3cc939ff, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CamaraFirtPerson
-  sensMouse: 200
+  sensMouse: 70
   tran: {fileID: 2121111805925789464}
 --- !u!1 &7729301523860524405
 GameObject:
@@ -218,6 +218,7 @@ MonoBehaviour:
   smhootCrouch: 3
   crouchScaleY: 0.5
   SpeedCrouch: 7.5
+  canvaESC: {fileID: 0}
 --- !u!1 &8110908387837310829
 GameObject:
   m_ObjectHideFlags: 0
