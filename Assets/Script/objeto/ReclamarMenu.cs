@@ -12,7 +12,8 @@ public class ReclamarMenu : MonoBehaviour
 
     void Start()
     {
-        
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
         canvasReclamar.SetActive(false);
 
         if (PlayerPrefs.GetInt("pendienteReclamar", 0) == 1)

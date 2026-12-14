@@ -44,7 +44,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 91ad3a5ae4ccc43a4bcca83c3cc939ff, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CamaraFirtPerson
-  sensMouse: 70
+  sensMouse: 200
   tran: {fileID: 2121111805925789464}
 --- !u!1 &7729301523860524405
 GameObject:
@@ -60,6 +60,7 @@ GameObject:
   - component: {fileID: 1634140317915422694}
   - component: {fileID: 2339764952024865926}
   - component: {fileID: 743594420671488078}
+  - component: {fileID: 7400719373672299497}
   m_Layer: 0
   m_Name: PlayerMenu
   m_TagString: Player
@@ -189,7 +190,7 @@ Rigidbody:
   m_UseGravity: 1
   m_IsKinematic: 0
   m_Interpolate: 1
-  m_Constraints: 0
+  m_Constraints: 80
   m_CollisionDetection: 1
 --- !u!114 &743594420671488078
 MonoBehaviour:
@@ -208,7 +209,7 @@ MonoBehaviour:
   tr: {fileID: 2121111805925789464}
   InputSalto: 32
   ForceJump: 6.5
-  DistanciaRaycats: 1.2
+  DistanciaRaycats: 1.4
   GroundJump:
     serializedVersion: 2
     m_Bits: 64
@@ -219,6 +220,14 @@ MonoBehaviour:
   crouchScaleY: 0.5
   SpeedCrouch: 7.5
   canvaESC: {fileID: 0}
+--- !u!81 &7400719373672299497
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7729301523860524405}
+  m_Enabled: 1
 --- !u!1 &8110908387837310829
 GameObject:
   m_ObjectHideFlags: 0
